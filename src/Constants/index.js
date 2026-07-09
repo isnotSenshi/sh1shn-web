@@ -97,7 +97,7 @@ export const otherProjects = [
     title: 'API Tech Race',
     github: 'https://github.com/isnotSenshi/api-tech-race',
     external: null,
-    tech: ['Go', 'Java', 'Rust', '.NET', 'JS'],
+    tech: ['Go', 'Java', 'Rust', '.NET', 'JS', 'PostgreSQL'],
     description: 'A race of 8 backend stacks to compare, in a measurable and visual way, how each technology handles reads, writes, and CPU under load — all fighting against the same PostgreSQL database so the comparison is fair.',
   },
 ];
