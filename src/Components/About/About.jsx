@@ -6,13 +6,17 @@ const skills = [
   'TypeScript',
   'Java',
   'React',
-  'Nest',
+  'NestJS',
+  'GraphQL',
+  'Module Federation',
   'Electron',
   'Flutter',
   'Python',
-  'Mongo DB',
-  'Docker',
-  'SQL'
+  'Oracle / SQL',
+  'OpenShift',
+  'Jenkins',
+  'AI agents & MCP',
+  'Ollama',
 ];
 
 const About = () => {
@@ -26,7 +30,7 @@ const About = () => {
         <div className="about-text">
           <p>
             I'm a Full Stack Software Developer based in Buenos Aires,
-            Argentina, with 6+ years of experience building and maintaining web
+            Argentina, with 7+ years of experience building and maintaining web
             applications at enterprise scale.
           </p>
           <p>
@@ -37,8 +41,13 @@ const About = () => {
             <a href="https://weplan-latam.com" target="_blank" rel="noopener noreferrer">
               WePlan
             </a>
-            ,  where I develop internal tools and systems for managing users at
-            enterprise scale in the telecommunications industry.
+            , where I develop internal tools and systems for managing users at
+            enterprise scale in the telecommunications industry, across Argentina,
+            Paraguay and Uruguay.
+          </p>
+          <p>
+            Outside work, I build AI-powered environments for communication, organization
+            and software development, with LLM agents, MCP and local models.
           </p>
           <p>Here are a few technologies I've been working with recently 🛠</p>
           <ul className="skills-list">

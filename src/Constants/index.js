@@ -20,11 +20,11 @@ export const experienceData = [
     company_url: 'https://weplan-latam.com',
     range: 'December 2021 – Present',
     duties: [
-      'Developed and maintained full stack web applications for large-scale telecommunications clients using React, TypeScript, Node.js, NestJS, Java, and GraphQL.',
-      'Designed and managed CI/CD pipelines with Jenkins across dev, QA, and production environments, automating build triggers and multi-stage deployments.',
-      'Orchestrated containerized microservices with OpenShift, managing pods, services, routes, and configmaps.',
-      'Owned production deployments during off-hours production deployments, including rollback procedures and system stability monitoring.',
-      'Migrated legacy codebases to modern architectures and enforced code quality standards using SonarQube.',
+      'Built and maintained full stack web applications for large-scale telecommunications clients using React, TypeScript, Node.js, NestJS, Java and GraphQL.',
+      'Migrated multiple legacy Java services to NestJS, from empty repositories to production in Argentina, Paraguay and Uruguay, with near-100% test coverage, while maintaining legacy Java 8 systems.',
+      'Designed and managed CI/CD pipelines with Jenkins across dev, QA and production, with SonarQube and Veracode quality gates on every build.',
+      'Helped migrate the customer-experience platform from a monolith — a single JS file holding every API call — to micro-frontends with Module Federation, GraphQL BFFs and containerized microservices on OpenShift.',
+      'Owned off-hours production deployments in three countries, including rollback procedures and system-stability monitoring.',
     ],
   },
   {
@@ -33,11 +33,8 @@ export const experienceData = [
     company_url: 'https://www.polytech.com.ar/',
     range: 'June 2021 – November 2021',
     duties: [
-      'Provided technical and commercial assistance to clients for hardware component sales.',
-      'Evaluated market metrics and managed digital marketing campaigns.',
-      'Handled procurement and inventory management processes.',
-      'Automated internal processes for the internal sales tool", reducing manual workload and improving team efficiency.',
-      'Improved customer-facing interfaces and redesigned service workflows" to enhance the client experience.',
+      'Automated internal processes for the sales tool, reducing manual workload and improving team efficiency.',
+      'Provided technical and commercial support to clients for hardware component sales.',
     ],
   },
   {
@@ -46,23 +43,30 @@ export const experienceData = [
     company_url: 'https://exisoft.com.ar/',
     range: 'May 2019 – December 2020',
     duties: [
-      'Developed and maintained ESB services for large-scale data archival systems for banking clients using IBM Integration Bus 10.',
+      'Developed and maintained ESB services for large-scale banking data-archival systems using IBM Integration Bus 10.',
       'Implemented SOAP and REST messaging protocols for enterprise service integration.',
-      'Designed SQL databases and developed stored procedures for data management and reporting.',
-      'Built backend services with Java and produced technical documentation.',
+      'Designed SQL databases and stored procedures; built backend services in Java with their technical documentation.',
     ],
   },
 ];
 
 export const featuredProjects = [
   {
+    title: 'Meido 🍵',
+    tech: ['Electron', 'React + TS', 'Claude Agent SDK', 'MCP', 'Monaco', 'Ollama'],
+    description:
+      `A desktop IDE where AI agents live and work alongside you. Each agent keeps a persistent, encrypted memory across sessions,
+       and drives the whole IDE through dozens of custom MCP tools: editor, terminals, Git, an HTTP client, a built-in browser,
+       read-only Oracle queries, an encrypted secrets vault and a Telegram bot to keep working from the phone.
+       Runs on Claude or ChatGPT, or fully local on the GPU with Ollama.`,
+  },
+  {
     title: 'DeadWeight 🏋️',
     external: 'https://isnotsenshi.github.io/deadweight-info/',
     tech: ['Flutter', 'Dart', 'Android + iOS', 'Google Drive Sync'],
     description:
-      `A gamified workout tracker that coaches you like Duolingo — plan and log your training on a real calendar,
-       and a reactive avatar cheers your progress and misses you when you skip.
-       Local-first with Google Drive sync, scheduled reminders, and a home-screen widget. Built with Flutter for Android and iOS.`,
+      `A gamified workout tracker that coaches you like Duolingo — plan and log your training on a real calendar
+       while a reactive avatar follows your progress. Local-first with Google Drive sync, reminders and a home-screen widget.`,
   },
   {
     title: 'BP Translator 🍔',
@@ -70,34 +74,32 @@ export const featuredProjects = [
     download: 'https://github.com/isnotSenshi/bp-translator-v1/releases/latest/download/bp-translator-Setup.exe',
     tech: ['React + Electron', 'JS', 'Python', 'Manga-OCR'],
     description:
-      `A desktop app for translating Japanese manga panels in real time.
-       Capture any area of your screen, extract the text using OCR, 
-       and get instant translations powered by OpenAI, Groq, or a fully local model — no internet required.`,
-  },
-  {
-    title: 'JessStudio 💅',
-    external: 'https://jesstudio-web.onrender.com/',
-    tech: ['React + Tailwind', 'Python Fast API', 'Mongo-DB'],
-    description:
-      `A booking web platform for a nail salon. Users can register, browse services, and schedule appointments, 
-      with integrated online payments with MercadoPago and a management system for handling bookings, schedules, and client itineraries. 
-      Built with a FastAPI backend and a MongoDB database, paired with a React + Tailwind CSS frontend, and Cloudinary for media storage.`,
+      `A desktop app that translates Japanese manga panels in real time.
+       Capture any area of the screen, extract the text with OCR and get instant translations
+       powered by OpenAI, Groq or a fully local model — no internet required.`,
   },
 ];
 
 export const otherProjects = [
   {
+    title: 'JessStudio',
+    github: null,
+    external: 'https://jesstudio-web.onrender.com/',
+    tech: ['React + TS', 'Python FastAPI', 'MongoDB'],
+    description: 'A booking platform for a nail salon — browse services and book a free slot with online payments via MercadoPago, while the owner manages bookings, schedules and clients from an admin panel.',
+  },
+  {
     title: 'GitGudGoGambling',
     github: 'https://github.com/isnotSenshi/GitGudGoGambling',
     external: null,
     tech: ['Electron', 'React + TS'],
-    description: 'Desktop simulator for Hi-Lo card counting on Infinite Blackjack. Real time count, calculates true count, bets using a Kelly Criterion-based system.',
+    description: 'Desktop simulator for Hi-Lo card counting on Infinite Blackjack — tracks a real-time running count, calculates the true count and sizes bets with a Kelly Criterion-based system.',
   },
   {
     title: 'API Tech Race',
     github: 'https://github.com/isnotSenshi/api-tech-race',
     external: null,
     tech: ['Go', 'Java', 'Rust', '.NET', 'JS', 'PostgreSQL'],
-    description: 'A race of 8 backend stacks to compare, in a measurable and visual way, how each technology handles reads, writes, and CPU under load — all fighting against the same PostgreSQL database so the comparison is fair.',
+    description: 'A race of 8 backend stacks that measures how each technology handles reads, writes and CPU under load — all against the same PostgreSQL database so the comparison stays fair.',
   },
 ];

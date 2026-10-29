@@ -108,6 +108,10 @@
 
 .fp-image a { display: block; width: 100%; height: 100%; }
 
+/* the description box overlaps the inner side of the image: push the logo to the free side */
+.featured-project .fp-mockup { background-position: 72% center; }
+.featured-project.right .fp-mockup { background-position: 28% center; }
+
 .fp-mockup {
   width: 32vw;
   height: 22vh;
@@ -116,11 +120,11 @@
   position: relative;
   overflow: hidden;
   transition: var(--transition);
-  /* every image scaled the same way into the identical box (not its natural size) */
+  /* logos are trimmed to their content; each mockup-N sets its own height so they read the same size */
   background-color: #0a0a0a;
   background-position: center;
   background-repeat: no-repeat;
-  background-size: contain;
+  background-size: auto 80%;
 
   &::before {
     content: '';
@@ -137,9 +141,9 @@
 /* Mockup visual backgrounds (positional: mockup-N matches featured project N).
    background-color matches each logo's own canvas so the contain-letterbox bars
    are seamless (incl. under the hover fuchsia-tint). */
-.mockup-1 { background-image: url('../../assets/images/deadweight-logo.png'); background-color: #000; }
-.mockup-2 { background-image: url('../../assets/images/bp-trslt-logo.gif'); background-color: #000; }
-.mockup-3 { background-image: url('../../assets/images/jess-studio-logo.png'); background-color: #f6e1d9; }
+.mockup-1 { background-image: url('../../assets/images/meido-logo.png'); background-color: #000; background-size: auto 95%; }
+.mockup-2 { background-image: url('../../assets/images/deadweight-logo.png'); background-color: #000; background-size: auto 68%; }
+.mockup-3 { background-image: url('../../assets/images/bp-trslt-logo.gif'); background-color: #000; background-size: auto 68%; }
 
 /* ══════════════════════════════
    Other Projects
@@ -283,6 +287,8 @@
   .featured-project.right .fp-links { justify-content: flex-start; }
 
   .fp-mockup { width: 100%; height: 100%; }
+  .featured-project .fp-mockup,
+  .featured-project.right .fp-mockup { background-position: center; }
 }
 
 @media (max-width: 480px) {
