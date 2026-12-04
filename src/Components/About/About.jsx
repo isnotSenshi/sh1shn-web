@@ -4,8 +4,9 @@ import './About.css';
 
 const skills = [
   'TypeScript',
+  'JavaScript, HTML & CSS',
+  'React (7 years)',
   'Java',
-  'React',
   'NestJS',
   'GraphQL',
   'Module Federation',
@@ -16,6 +17,9 @@ const skills = [
   'OpenShift',
   'Jenkins',
   'AI agents & MCP',
+  'RAG pipelines',
+  'LLM fine-tuning (LoRA)',
+  'ExLlama',
   'Ollama',
 ];
 
@@ -34,8 +38,8 @@ const About = () => {
             applications at enterprise scale.
           </p>
           <p>
-            I work across the entire stack — from crafting responsive frontends with React
-            and TypeScript, to building powerful backend services with a versatile toolkit
+            I work across the entire stack — from crafting responsive frontends with React (7 years),
+            TypeScript, HTML, CSS and JavaScript, to building powerful backend services with a versatile toolkit
             tailored to each project's needs, to taking ownership of production deployments and
             DevOps practices. Currently at {' '}
             <a href="https://weplan-latam.com" target="_blank" rel="noopener noreferrer">
@@ -47,7 +51,8 @@ const About = () => {
           </p>
           <p>
             Outside work, I build AI-powered environments for communication, organization
-            and software development, with LLM agents, MCP and local models.
+            and software development, with LLM agents, MCP, RAG pipelines and LoRA
+            fine-tuning of open-weights models running locally.
           </p>
           <p>Here are a few technologies I've been working with recently 🛠</p>
           <ul className="skills-list">

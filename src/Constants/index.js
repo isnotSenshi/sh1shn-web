@@ -21,10 +21,12 @@ export const experienceData = [
     range: 'December 2021 – Present',
     duties: [
       'Built and maintained full stack web applications for large-scale telecommunications clients using React, TypeScript, Node.js, NestJS, Java and GraphQL.',
-      'Migrated multiple legacy Java services to NestJS, from empty repositories to production in Argentina, Paraguay and Uruguay, with near-100% test coverage, while maintaining legacy Java 8 systems.',
+      'Migrated multiple legacy Java services to NestJS, from empty repositories to production in Argentina, Paraguay and Uruguay, with up to 99% test coverage, a client requirement we met.',
+      'Upgraded legacy Java services from Java 8 to Java 21 and 25 with Spring Boot 4, keeping them stable in production.',
+      'Integrated a Kafka producer for mobile app notifications, owning the secure connection (SASL/SCRAM) and the message format.',
       'Designed and managed CI/CD pipelines with Jenkins across dev, QA and production, with SonarQube and Veracode quality gates on every build.',
-      'Helped migrate the customer-experience platform from a monolith — a single JS file holding every API call — to micro-frontends with Module Federation, GraphQL BFFs and containerized microservices on OpenShift.',
-      'Owned off-hours production deployments in three countries, including rollback procedures and system-stability monitoring.',
+      'Helped migrate the customer-experience platform, a ~50,000-line JavaScript monolith, to micro-frontends with Module Federation, GraphQL BFFs and NestJS microservices on OpenShift, without service interruption. Proposed and built the first shared state between micro-frontends, keeping customer data out of URLs and browser storage.',
+      'One of two engineers in charge of off-hours production releases in three countries, with the team lead: rollbacks, hotfixes and post-release stability checks on OpenShift.',
     ],
   },
   {
@@ -38,10 +40,20 @@ export const experienceData = [
     ],
   },
   {
+    title: 'Freelance Developer & Programming Tutor',
+    company: 'Self-employed',
+    company_url: null,
+    range: 'February 2020 – May 2021',
+    duties: [
+      'Delivered freelance web development projects for independent clients, from requirements to deployment.',
+      'Taught private lessons in Algorithms and Data Structures I & II to university students.',
+    ],
+  },
+  {
     title: 'Backend Developer',
     company: 'Exisoft S.A.',
     company_url: 'https://exisoft.com.ar/',
-    range: 'May 2019 – December 2020',
+    range: 'May 2019 – December 2019',
     duties: [
       'Developed and maintained ESB services for large-scale banking data-archival systems using IBM Integration Bus 10.',
       'Implemented SOAP and REST messaging protocols for enterprise service integration.',
@@ -53,11 +65,12 @@ export const experienceData = [
 export const featuredProjects = [
   {
     title: 'Meido 🍵',
-    tech: ['Electron', 'React + TS', 'Claude Agent SDK', 'MCP', 'Monaco', 'Ollama'],
+    tech: ['Electron', 'React + TS', 'Claude Agent SDK', 'MCP', 'RAG', 'Monaco', 'Ollama'],
     description:
       `A desktop IDE where AI agents live and work alongside you. Each agent keeps a persistent, encrypted memory across sessions,
        and drives the whole IDE through dozens of custom MCP tools: editor, terminals, Git, an HTTP client, a built-in browser,
        read-only Oracle queries, an encrypted secrets vault and a Telegram bot to keep working from the phone.
+       Agents recall past work through a RAG pipeline with local embeddings and semantic search.
        Runs on Claude or ChatGPT, or fully local on the GPU with Ollama.`,
   },
   {
@@ -81,6 +94,13 @@ export const featuredProjects = [
 ];
 
 export const otherProjects = [
+  {
+    title: 'Local LLM Fine-Tuning',
+    github: null,
+    external: null,
+    tech: ['Python', 'LoRA / PEFT', 'ExLlamaV3', 'Gemma', 'CUDA'],
+    description: 'LoRA fine-tuning of a 31B open-weights model (Gemma) on curated conversational data, with custom evaluation sets to compare versions and self-hosted inference on two RTX 3090 GPUs.',
+  },
   {
     title: 'JessStudio',
     github: null,
