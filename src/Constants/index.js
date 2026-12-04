@@ -65,13 +65,13 @@ export const experienceData = [
 export const featuredProjects = [
   {
     title: 'Meido 🍵',
-    tech: ['Electron', 'React + TS', 'Claude Agent SDK', 'MCP', 'RAG', 'Monaco', 'Ollama'],
+    tech: ['Node + TS', 'Electron', 'Android', 'Claude Agent SDK', 'MCP', 'RAG', 'Ollama', 'Whisper', 'Tailscale'],
     description:
-      `A desktop IDE where AI agents live and work alongside you. Each agent keeps a persistent, encrypted memory across sessions,
-       and drives the whole IDE through dozens of custom MCP tools: editor, terminals, Git, an HTTP client, a built-in browser,
-       read-only Oracle queries, an encrypted secrets vault and a Telegram bot to keep working from the phone.
-       Agents recall past work through a RAG pipeline with local embeddings and semantic search.
-       Runs on Claude or ChatGPT, or fully local on the GPU with Ollama.`,
+      `A self-hosted AI agent living on its own Linux tower with two RTX 3090s. It runs there as a long-lived service,
+       with a persistent, encrypted memory, custom MCP tools and an encrypted secrets vault, and recalls past work
+       through a RAG pipeline with local embeddings and semantic search. You reach it from an Electron desktop client
+       on the PC, with a live view of the tower's screen, or from a native Android app built on the tower that
+       connects over Tailscale from anywhere, with voice notes transcribed by a local Whisper model.`,
   },
   {
     title: 'DeadWeight 🏋️',
